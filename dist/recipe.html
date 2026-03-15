@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    .font-editorial-serif { font-family: 'Playfair Display', serif; }
+    .font-editorial-sans { font-family: 'Inter', sans-serif; }
+    
+    /* Smooth reveal on scroll */
+    @keyframes revealUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-reveal { animation: revealUp 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+  </style>
+</head>
+<body class="bg-white text-stone-900 font-editorial-sans">
+
+  <header class="border-b border-stone-200">
+    <div class="max-w-[1600px] mx-auto flex flex-col items-center py-20 px-6 animate-reveal">
+      <h1 class="mb-4 text-6xl italic tracking-tighter md:text-8xl font-editorial-serif">The Food Lab.</h1>
+      <p class="text-[10px] uppercase tracking-[0.5em] font-semibold text-stone-400">Editorial Photography & Styling</p>
+    </div>
+    
+    <nav class="border-t border-stone-200">
+      <div class="max-w-[1600px] mx-auto grid grid-cols-2 md:grid-cols-4 text-center text-[10px] uppercase tracking-[0.3em] font-bold">
+        <a href="#" class="py-6 transition-colors border-r border-stone-200 hover:bg-stone-50">Portfolio</a>
+        <a href="#" class="py-6 transition-colors border-r border-stone-200 hover:bg-stone-50">Stories</a>
+        <a href="#" class="py-6 transition-colors border-r border-stone-200 md:border-r-0 lg:border-r hover:bg-stone-50">About</a>
+        <a href="#" class="py-6 transition-colors hover:bg-stone-50">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="max-w-[1600px] mx-auto border-b border-stone-200 overflow-hidden">
+    <div class="group relative aspect-[21/9] overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1495521821757-a1efb6729352?q=80&w=2052&auto=format&fit=crop" 
+           class="w-full h-full object-cover transition-transform duration-[4000ms] group-hover:scale-105">
+      <div class="absolute inset-0 bg-black/10"></div>
+    </div>
+  </section>
+
+  <main class="max-w-[1600px] mx-auto grid md:grid-cols-2 lg:grid-cols-3">
+    
+    <div class="p-12 transition-all duration-700 border-b cursor-pointer group border-stone-200 md:border-r hover:bg-stone-50">
+      <div class="aspect-[4/5] overflow-hidden mb-8">
+        <img src="https://images.unsplash.com/photo-1547517023-7ca0c162f816?q=80&w=2070&auto=format&fit=crop" 
+             class="object-cover w-full h-full transition-all duration-1000 grayscale group-hover:grayscale-0 group-hover:scale-105">
+      </div>
+      <span class="text-[9px] uppercase tracking-widest text-stone-400">Issue No. 04</span>
+      <h2 class="mt-2 text-3xl italic font-editorial-serif">Organic Texture</h2>
+      <p class="mt-4 text-sm font-light leading-relaxed text-stone-500">Exploring the visual language of natural ingredients through macro lenses.</p>
+    </div>
+
+    <div class="p-12 transition-all duration-700 border-b cursor-pointer group border-stone-200 lg:border-r hover:bg-stone-50">
+      <div class="aspect-[4/5] overflow-hidden mb-8">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=2070&auto=format&fit=crop" 
+             class="object-cover w-full h-full transition-all duration-1000 grayscale group-hover:grayscale-0 group-hover:scale-105">
+      </div>
+      <span class="text-[9px] uppercase tracking-widest text-stone-400">Issue No. 05</span>
+      <h2 class="mt-2 text-3xl italic font-editorial-serif">Modern Rustic</h2>
+      <p class="mt-4 text-sm font-light leading-relaxed text-stone-500">A study on shadow and light in contemporary kitchen environments.</p>
+    </div>
+
+    <div class="p-12 transition-all duration-700 border-b cursor-pointer group border-stone-200 hover:bg-stone-50">
+      <div class="aspect-[4/5] overflow-hidden mb-8">
+        <img src="https://img.freepik.com/premium-photo/bakers-art-bread-rolls_729149-4133.jpg" 
+             class="object-cover w-full h-full transition-all duration-1000 grayscale group-hover:grayscale-0 group-hover:scale-105">
+      </div>
+      <span class="text-[9px] uppercase tracking-widest text-stone-400">Issue No. 06</span>
+      <h2 class="mt-2 text-3xl italic font-editorial-serif">The Baker's Art</h2>
+      <p class="mt-4 text-sm font-light leading-relaxed text-stone-500">Capturing the delicate process of traditional bread making and pastry styling.</p>
+    </div>
+
+  </main>
+
+  <section class="max-w-[1600px] mx-auto py-32 px-6 text-center border-b border-stone-200">
+    <div class="max-w-xl mx-auto">
+      <h3 class="mb-6 text-4xl italic font-editorial-serif">Stay Inspired.</h3>
+      <p class="mb-10 text-sm font-light tracking-wide text-stone-500">Join our monthly journal for editorial insights and styling tips.</p>
+      <div class="flex flex-col gap-4 pb-2 border-b md:flex-row border-stone-200">
+        <input type="email" placeholder="Your Email Address" class="w-full text-sm font-light bg-transparent outline-none">
+        <button class="text-[10px] uppercase tracking-[0.3em] font-bold hover:text-stone-400 transition">Subscribe</button>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

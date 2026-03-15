@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300&family=Montserrat:wght@200;400&display=swap" rel="stylesheet">
+  <style>
+    .font-studio-serif { font-family: 'Cormorant Garamond', serif; }
+    .font-studio-sans { font-family: 'Montserrat', sans-serif; }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    .animate-slow-fade { animation: fadeIn 2s ease-in forwards; }
+  </style>
+</head>
+<body class="bg-[#F7F4F0] text-stone-800 font-studio-sans overflow-x-hidden">
+
+  <nav class="sticky top-0 z-50 bg-[#F7F4F0]/90 backdrop-blur-md border-b border-stone-200 px-8 py-6 flex justify-between items-center">
+    <div class="text-2xl font-medium tracking-widest uppercase font-studio-serif">Studio Rome</div>
+    <ul class="hidden md:flex gap-12 text-[10px] uppercase tracking-[0.3em] font-medium">
+      <li class="transition cursor-pointer hover:text-stone-400">Shop</li>
+      <li class="transition cursor-pointer hover:text-stone-400">Process</li>
+      <li class="transition cursor-pointer hover:text-stone-400">About</li>
+    </ul>
+    <div class="text-[10px] uppercase tracking-widest font-bold">Cart (0)</div>
+  </nav>
+
+  <header class="px-6 py-20 mx-auto text-center max-w-7xl animate-slow-fade">
+    <h1 class="mb-8 text-6xl italic md:text-9xl font-studio-serif">Handcrafted <br> <span class="text-stone-400">Earthware</span></h1>
+    <p class="text-xs uppercase tracking-[0.6em] mb-12 font-light">Timeless. Minimal. Organic.</p>
+    <div class="w-full h-[60vh] bg-stone-200 rounded-sm overflow-hidden relative">
+      <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?q=80&w=2070" 
+           class="object-cover w-full h-full brightness-95">
+    </div>
+  </header>
+
+  <section class="grid items-start gap-24 px-6 py-32 mx-auto max-w-7xl md:grid-cols-2">
+    
+    <div class="relative cursor-pointer group">
+      <div class="aspect-[3/4] overflow-hidden bg-stone-100 rounded-sm transition-all duration-1000 group-hover:shadow-2xl">
+        <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?q=80&w=2070" 
+             class="w-full h-full object-cover transition-transform duration-[3000ms] group-hover:scale-105">
+      </div>
+      <div class="flex items-baseline justify-between mt-8">
+        <h3 class="text-3xl italic font-studio-serif">The Vessel</h3>
+        <span class="text-sm font-light">$120</span>
+      </div>
+      <p class="text-[9px] uppercase tracking-widest text-stone-400 mt-2">Sculpted Clay</p>
+    </div>
+
+    <div class="relative cursor-pointer group md:mt-40">
+      <div class="aspect-[3/4] overflow-hidden bg-stone-100 rounded-sm transition-all duration-1000 group-hover:shadow-2xl">
+        <img src="https://i.etsystatic.com/34625692/r/il/8e6518/4047423576/il_570xN.4047423576_qrwf.jpg" 
+             class="w-full h-full object-cover transition-transform duration-[3000ms] group-hover:scale-105">
+      </div>
+      <div class="flex items-baseline justify-between mt-8">
+        <h3 class="text-3xl italic font-studio-serif">Stone Bowl</h3>
+        <span class="text-sm font-light">$85</span>
+      </div>
+      <p class="text-[9px] uppercase tracking-widest text-stone-400 mt-2">Natural Texture</p>
+    </div>
+
+  </section>
+
+  <section class="py-32 bg-stone-100">
+    <div class="grid items-center gap-16 px-6 mx-auto max-w-7xl md:grid-cols-2">
+      <div class="pr-12 space-y-8">
+        <span class="text-xs tracking-widest uppercase text-stone-400">The Workshop</span>
+        <h2 class="text-5xl italic leading-snug font-studio-serif">Shaped by the hands of time.</h2>
+        <p class="text-sm font-light leading-loose text-stone-500">
+          Each piece is individually turned and fired in our Rome-based studio. 
+          We celebrate the imperfections—the unique marks of the maker.
+        </p>
+        <button class="bg-stone-800 text-white px-10 py-4 text-[10px] uppercase tracking-widest rounded-full hover:bg-stone-700 transition">
+          Discover Our Process
+        </button>
+      </div>
+      <div class="overflow-hidden shadow-xl aspect-square bg-stone-200">
+        <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?q=80&w=2070" class="object-cover w-full h-full">
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

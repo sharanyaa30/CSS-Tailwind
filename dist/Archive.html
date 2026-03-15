@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+  <style>
+    .font-heritage-serif { font-family: 'Cormorant Garamond', serif; }
+    .font-heritage-body { font-family: 'Playfair Display', serif; }
+    .font-heritage-sans { font-family: 'Montserrat', sans-serif; }
+    
+    /* Reveal effect for vintage photos */
+    .sepia-reveal {
+      filter: sepia(0.3) contrast(1.1);
+      transition: all 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .sepia-reveal:hover {
+      filter: sepia(0) contrast(1);
+      transform: scale(1.02);
+    }
+  </style>
+</head>
+<body class="bg-[#F4F1EA] text-[#2C2C2C] font-heritage-body selection:bg-[#D4C5A1]">
+
+  <nav class="border-b border-[#2C2C2C]/10 px-8 py-10">
+    <div class="flex flex-col items-center mx-auto max-w-7xl">
+      <h1 class="text-4xl md:text-5xl font-heritage-serif tracking-[0.1em] uppercase mb-8">The Archive</h1>
+      <ul class="flex gap-12 text-[10px] uppercase tracking-[0.3em] font-heritage-sans font-medium opacity-70">
+        <li class="transition cursor-pointer hover:opacity-100">Collections</li>
+        <li class="transition cursor-pointer hover:opacity-100">Exhibitions</li>
+        <li class="transition cursor-pointer hover:opacity-100">Our Story</li>
+        <li class="transition cursor-pointer hover:opacity-100">Support</li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="max-w-6xl px-6 py-24 mx-auto text-center">
+    <div class="border-[1px] border-[#2C2C2C]/20 p-4 md:p-8 inline-block mb-12">
+      <div class="border-[1px] border-[#2C2C2C]/40 px-12 py-16 md:px-24 md:py-32">
+        <span class="text-[10px] font-heritage-sans uppercase tracking-[0.5em] block mb-6">Established 2026</span>
+        <h2 class="mb-8 text-6xl italic leading-tight md:text-8xl font-heritage-serif">Preserving <br>The Present</h2>
+        <p class="max-w-sm mx-auto text-sm italic tracking-widest font-heritage-sans opacity-60">Documenting the stories that shape our digital era.</p>
+      </div>
+    </div>
+  </header>
+
+  <section class="px-6 pb-40 mx-auto max-w-7xl">
+    <div class="grid items-center gap-24 md:grid-cols-2">
+      
+      <div class="cursor-pointer group">
+        <div class="relative overflow-hidden bg-stone-200 aspect-[4/5] rounded-sm">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=1964" 
+               class="object-cover w-full h-full sepia-reveal">
+          <div class="absolute inset-0 border-[15px] border-[#F4F1EA] opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+        </div>
+        <div class="mt-8 border-l border-[#2C2C2C] pl-6 py-2">
+          <h3 class="text-2xl tracking-wider uppercase font-heritage-serif">The Lens Gallery</h3>
+          <p class="text-[10px] font-heritage-sans uppercase tracking-widest mt-2 opacity-50">Photography • 19th Century Style</p>
+        </div>
+      </div>
+
+      <div class="cursor-pointer group md:mt-40">
+        <div class="relative overflow-hidden bg-stone-200 aspect-[4/5] rounded-sm">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?q=80&w=2070" 
+               class="object-cover w-full h-full sepia-reveal">
+          <div class="absolute inset-0 border-[15px] border-[#F4F1EA] opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+        </div>
+        <div class="mt-8 border-l border-[#2C2C2C] pl-6 py-2">
+          <h3 class="text-2xl tracking-wider uppercase font-heritage-serif">Literary Manuscripts</h3>
+          <p class="text-[10px] font-heritage-sans uppercase tracking-widest mt-2 opacity-50">Archived Documents • Curated</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="bg-[#2C2C2C] text-[#F4F1EA] py-32 px-6">
+    <div class="max-w-4xl mx-auto space-y-12 text-center">
+      <h3 class="text-4xl italic md:text-5xl font-heritage-serif">"History is a gallery of pictures in which there are few originals and many copies."</h3>
+      <div class="w-16 h-px bg-[#F4F1EA]/30 mx-auto"></div>
+      <p class="text-xs font-heritage-sans uppercase tracking-[0.4em] opacity-60">— Alexis de Tocqueville</p>
+      <button class="border border-[#F4F1EA]/40 px-10 py-4 text-[10px] uppercase tracking-[0.3em] hover:bg-[#F4F1EA] hover:text-[#2C2C2C] transition-all duration-500">
+        Explore Membership
+      </button>
+    </div>
+  </section>
+
+</body>
+</html>
